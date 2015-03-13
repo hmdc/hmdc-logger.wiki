@@ -37,12 +37,11 @@ Instead of re-implementing logging for every module, you can import the wrapper 
 * When enabling file logging, please note the first argument does ''not'' take a trailing slash.
 
 You can log messages as follows:
-    self.hmdclog.log('info', "Informational logging message.")
-    self.hmdclog.log('debug', "A debugging statement.")
-    self.hmdclog.log('warning', "Non-critical information.")
-    self.hmdclog.log('error', "A problem has occurred.")
-    self.hmdclog.log('critical', "A serious issue arose.")
-
+* `self.hmdclog.log('info', "Informational logging message.")`
+* `self.hmdclog.log('debug', "A debugging statement.")`
+* `self.hmdclog.log('warning', "Non-critical information.")`
+* `self.hmdclog.log('error', "A problem has occurred.")`
+* `self.hmdclog.log('critical', "A serious issue arose.")`
 
 ## Calling HMDCLogger
 
