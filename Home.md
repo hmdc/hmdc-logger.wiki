@@ -31,9 +31,9 @@ Instead of re-implementing logging for every module, you can import the wrapper 
 
 * This example module takes in variables for the debug level, and booleans for logging to console and logging to a file (they are ''not'' mutually exclusive).
 * The optional debugging parameters are superseded by settings from a conf file (of which the process of import/parsing is not detailed here).
-* An existing instance of HMDCLogger can be passed via @@logger@@ parameter if this class is being imported. It will supersede conf file settings and/or any debugging variables passed to the class.
+* An existing instance of HMDCLogger can be passed via `logger` parameter if this class is being imported. It will supersede conf file settings and/or any debugging variables passed to the class.
 * A new instance of HMDCLogger is created with an identifier and the debug level. A list of debug levels is available at [[https://docs.python.org/2/library/logging.html#logging-levels | docs.python.org]].
-* Calling @@log_to_console()@@ or @@log_to_file()@@ enables that respective logging.
+* Calling `log_to_console()` or `log_to_file()` enables that respective logging.
 * When enabling file logging, please note the first argument does ''not'' take a trailing slash.
 
 You can log messages as follows:
