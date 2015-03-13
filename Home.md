@@ -1,6 +1,6 @@
 # HMDC Python Logging Wrapper
 
-Instead of re-implementing logging for every module, you can import the wrapper module that takes care of a majority of the process, making the process easier. The module is @@hmdclogger.py@@.
+Instead of re-implementing logging for every module, you can import the wrapper module that takes care of a majority of the process, making the process easier.
 
 ## Example Usage
 
