@@ -47,7 +47,7 @@ You can log messages as follows:
 ## Calling HMDCLogger
 
 There are additional optional parameters when creating an instance of HMDCLogger:
-* @@name@@ (required)
-* @@debug_level@@ (required)
-* @@log_format@@ (optional) - Please note, the Python logger is not flexible in some areas; the attribute @@funcName@@ will not work because this picks up the wrapper function and not the actual module function adding the log. This is resolved by hardcoding the attribute by querying the Python stack. A complete list of attributes is available at [[https://docs.python.org/2/library/logging.html#logrecord-attributes | docs.python.org]]. ''The default is really good, so I don't suggest modifying this unless you really need to.''
-* @@date_format@@ (optional) - The date format is completely customizable.
+* `name` (required)
+* `debug_level` (required)
+* `log_format` (optional) - Please note, the Python logger is not flexible in some areas; the attribute `funcName` will not work because this picks up the wrapper function and not the actual module function adding the log. This is resolved by hardcoding the attribute by querying the Python stack. A complete list of attributes is available at [[https://docs.python.org/2/library/logging.html#logrecord-attributes | docs.python.org]]. ''The default is really good, so I don't suggest modifying this unless you really need to.''
+* `date_format` (optional) - The date format is completely customizable.
