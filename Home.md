@@ -6,8 +6,6 @@ Instead of re-implementing logging for every module, you can import the wrapper 
 
     def __init__(self, logger=None, debug_level=None, log_to_console=False, log_to_file=False):
 
-      self.settings = self.get_settings()
-
       if logger is None:
         self.hmdclog = self._set_logger(debug_level, log_to_console, log_to_file)
       else:
@@ -39,11 +37,11 @@ Instead of re-implementing logging for every module, you can import the wrapper 
 * When enabling file logging, please note the first argument does ''not'' take a trailing slash.
 
 You can log messages as follows:
-* @@self.hmdclog.log('info', "Informational logging message.")@@
-* @@self.hmdclog.log('debug', "A debugging statement.")@@
-* @@self.hmdclog.log('warning', "Non-critical information.")@@
-* @@self.hmdclog.log('error', "A problem has occurred.")@@
-* @@self.hmdclog.log('critical', "A serious issue arose.")@@
+    self.hmdclog.log('info', "Informational logging message.")
+    self.hmdclog.log('debug', "A debugging statement.")
+    self.hmdclog.log('warning', "Non-critical information.")
+    self.hmdclog.log('error', "A problem has occurred.")
+    self.hmdclog.log('critical', "A serious issue arose.")
 
 
 ## Calling HMDCLogger
